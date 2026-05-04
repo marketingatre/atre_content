@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "regions": ["gru1"],
+  "functions": {
+    "app/api/generate/carrossel/route.js": { "maxDuration": 120 },
+    "app/api/generate/[slug]/route.js": { "maxDuration": 60 },
+    "app/api/refine/carrossel/route.js": { "maxDuration": 60 },
+    "app/api/refine/[slug]/route.js": { "maxDuration": 60 },
+    "app/api/diagnostico/finalizar/route.js": { "maxDuration": 60 }
+  }
+}
